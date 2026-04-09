@@ -1,0 +1,32 @@
+{
+  "timestamp": "2026-04-09 17:40:34",
+  "email_subject": "Team meeting notes \u2014 Thursday Sprint Review",
+  "sender": "sarah.johnson@company.com",
+  "final_verdict": "SAFE",
+  "risk_score": 0,
+  "rule_based": {
+    "label": "SAFE",
+    "score": 0,
+    "flags": [],
+    "keyword_hits": []
+  },
+  "ml_analysis": {
+    "label": "SAFE",
+    "confidence": 84.0
+  },
+  "header_analysis": {
+    "spf_pass": true,
+    "dkim_pass": true,
+    "dmarc_pass": true,
+    "sender_mismatch": false,
+    "reply_to_mismatch": false,
+    "suspicious_origin": false,
+    "flags": []
+  },
+  "explanation": "This email appears to be safe based on current analysis. ML model classified it as SAFE with 84.0% confidence.",
+  "recommendations": [
+    "Email appears safe \u2014 standard caution still applies",
+    "Never share passwords via email",
+    "Keep your security software updated"
+  ]
+}

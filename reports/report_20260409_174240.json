@@ -1,0 +1,35 @@
+{
+  "timestamp": "2026-04-09 17:42:40",
+  "email_subject": "URGENT: Verify your Netflix account NOW",
+  "sender": "billing@netfl1x-support.com",
+  "final_verdict": "PHISHING",
+  "risk_score": 100,
+  "rule_based": {
+    "label": "PHISHING",
+    "score": 100,
+    "flags": [
+      "Phishing keywords detected: act now, dear customer",
+      "Suspicious pattern: http://",
+      "Suspicious pattern: login",
+      "High urgency language: urgent, immediately",
+      "Generic greeting 'dear customer' \u2014 not personalized, mass phishing indicator"
+    ],
+    "keyword_hits": [
+      "act now",
+      "dear customer"
+    ]
+  },
+  "ml_analysis": {
+    "label": "PHISHING",
+    "confidence": 90.0
+  },
+  "header_analysis": null,
+  "explanation": "This email shows strong signs of being a phishing attack. Key indicators found: Phishing keywords detected: act now, dear customer; Suspicious pattern: http://. ML model classified it as PHISHING with 90.0% confidence.",
+  "recommendations": [
+    "Do NOT click any links in this email",
+    "Do NOT provide any personal information",
+    "Report this email to your IT/security team",
+    "Delete the email immediately",
+    "If you clicked a link, change your passwords immediately"
+  ]
+}

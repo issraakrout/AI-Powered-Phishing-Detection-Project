@@ -1,0 +1,26 @@
+{
+  "timestamp": "2026-04-09 18:06:57",
+  "email_subject": "Classes start today \ud83d\udcc5Where will you be next term?",
+  "sender": "admissions@uopeople.edu",
+  "final_verdict": "SAFE",
+  "risk_score": 10,
+  "rule_based": {
+    "label": "SAFE",
+    "score": 10,
+    "flags": [
+      "Excessive ALL-CAPS text (16 instances) \u2014 pressure tactic"
+    ],
+    "keyword_hits": []
+  },
+  "ml_analysis": {
+    "label": "SAFE",
+    "confidence": 54.0
+  },
+  "header_analysis": null,
+  "explanation": "This email appears to be safe based on current analysis. Key indicators found: Excessive ALL-CAPS text (16 instances) \u2014 pressure tactic. ML model classified it as SAFE with 54.0% confidence.",
+  "recommendations": [
+    "Email appears safe \u2014 standard caution still applies",
+    "Never share passwords via email",
+    "Keep your security software updated"
+  ]
+}

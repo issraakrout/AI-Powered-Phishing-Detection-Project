@@ -1,0 +1,27 @@
+[
+  {
+    "subject": "URGENT: Verify your Netflix account NOW",
+    "sender": "billing@netfl1x-support.com",
+    "body": "Dear Customer, your Netflix account will be suspended unless you update your payment details immediately. Click here: http://netfl1x-secure-login.com/update. ACT NOW before your account expires!"
+  },
+  {
+    "subject": "Your Amazon order has been shipped",
+    "sender": "shipment@amazon.com",
+    "body": "Hello, your order #112-3456789 has been shipped. Estimated delivery is Friday. You can track your package using the link in your account. Thank you for shopping with us."
+  },
+  {
+    "subject": "Congratulations! You have been selected",
+    "sender": "winner@free-prizes-online.tk",
+    "body": "Dear User, CONGRATULATIONS!!! You have been SELECTED to receive a FREE iPhone 15!!! Claim your prize NOW!!! Limited time offer!!! Click here immediately before it expires!!!"
+  },
+  {
+    "subject": "Meeting rescheduled to Thursday",
+    "sender": "alice@mycompany.com",
+    "body": "Hi team, just a heads up that the weekly meeting has been moved to Thursday at 2pm due to a conflict. Please update your calendars. Thanks, Alice"
+  },
+  {
+    "subject": "Your bank account requires immediate attention",
+    "sender": "security@bankofamerica-secure-login.com",
+    "body": "Dear Account Holder, unusual activity was detected on your account. To prevent suspension, please confirm your login credentials and billing information by clicking below. Failure to verify within 24 hours will result in account closure."
+  }
+]
