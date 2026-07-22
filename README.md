@@ -1,6 +1,6 @@
 # 🛡️ AI-Powered Phishing Email Detection System
 
-> A free, beginner-friendly Python tool that detects phishing emails using rule-based analysis + machine learning — no API keys, no paid subscriptions.
+> A free, beginner-friendly Python tool that detects phishing emails using rule-based analysis + machine learning 
 
 ---
 
